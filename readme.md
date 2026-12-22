@@ -107,9 +107,3 @@ In `sticky_photo_frame.ino`, register additional HTTP routes inside `routes()` u
 - Added Darkness (`-100` to `+100`), Alternate B&W toggle, and Reset Adjustments controls.
 - Added UP (`GPIO5`) / DOWN (`GPIO6`) photo cycling, AI/OK (`GPIO4`) deep sleep & wake restore, and GPIO48 buzzer beeps.
 ```
-
----
-
-## License
-
-Choose a license that fits your repository (such as **MIT** for open-source sharing) and include a `LICENSE` file in the root directory.
