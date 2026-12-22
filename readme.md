@@ -1,4 +1,4 @@
-# Sticky Photo Library (`reTerminal Sticky`)
+# Sticky Photo Frame for the ReTerminal Sticky
 
 An offline-first photo converter, microSD multi-image library, and web file manager for the **Seeed Studio reTerminal Sticky** e-paper display, built with Arduino (`esp32` core) and `Seeed_GFX2`.
 
